@@ -1,0 +1,487 @@
+order_id,date,product,qty,unit_price,payment
+5001,2026-10-31,coffee,1.0,45 EGP,cash
+5002,2026-10-14,Juice,2.0,35,cash
+5003,2026-10-03,Cake,1.0,60,card
+5004,2026-10-04,coffee,1.0,45 EGP,cash
+5005,2026-10-02,coffee,3.0,45,card
+5006,2026-10-15,Tea,3.0,20 EGP,card
+5007,2026-10-26,Tea,3.0,20 EGP,cash
+5008,2026-10-09,coffee,1.0,45,cash
+5009,2026-10-02,Sandwich,1.0,70 EGP,wallet
+5010,2026-10-31, Coffee,1.0,45,cash
+5011,2026-10-06,Tea,3.0,20,cash
+5012,2026-10-26,tea,1.0,20 EGP,cash
+5013,2026-10-06,coffee,2.0,45 EGP,card
+5014,2026-10-24,sandwich,20.0,70 EGP,card
+5015,2026-10-07,cake,4.0,60 EGP,card
+5016,2026-10-18,Sandwich,1.0,70 EGP,wallet
+5017,2026-10-10,Tea,1.0,20,cash
+5018,2026-10-29,juice,4.0,35 EGP,cash
+5019,2026-10-10,juice,2.0,35 EGP,cash
+5020,2026-10-24,coffee,1.0,45 EGP,cash
+5021,2026-10-07,cake,3.0,60,card
+5022,2026-10-13,cake,2.0,60 EGP,card
+5023,2026-10-01,coffee,1.0,45 EGP,card
+5024,2026-10-04,coffee,3.0,45 EGP,wallet
+5025,2026-10-20,coffee,3.0,45,cash
+5026,2026-10-29,tea,1.0,20,cash
+5027,2026-10-08,coffee,1.0,45 EGP,cash
+5028,2026-10-29,coffee,2.0,45,cash
+5029,2026-10-16,cake,1.0,60,cash
+5030,2026-10-15,juice,2.0,35 EGP,cash
+5031,2026-10-10,cake,1.0,60 EGP,cash
+5032,2026-10-15,juice,2.0,35 EGP,card
+5033,2026-10-11,JUICE,1.0,35,cash
+5034,2026-10-08, Coffee,1.0,45,card
+5035,2026-10-13,COFFEE ,1.0,45,cash
+5036,2026-10-26,Tea,3.0,20 EGP,card
+5037,2026-10-24,cake,2.0,60 EGP,cash
+5038,2026-10-14,Tea,2.0,20,cash
+5039,2026-10-29,coffee,4.0,45 EGP,card
+5040,2026-10-17,cake,2.0,60 EGP,cash
+5041,2026-10-28,cake,1.0,60,cash
+5042,2026-10-28,juice,2.0,35 EGP,card
+5043,2026-10-18,COFFEE ,1.0,45,card
+5044,2026-10-12,cake,-3.0,60 EGP,cash
+5045,2026-10-27,coffee,2.0,45,wallet
+5046,2026-10-03,juice,2.0,35,cash
+5047,2026-10-13,tea,1.0,20,wallet
+5048,2026-10-11,Cake,1.0,60,cash
+5049,2026-10-05,coffee,3.0,45 EGP,wallet
+5050,2026-10-24,juice,2.0,35 EGP,cash
+5051,2026-10-20,Cake,3.0,60 EGP,card
+5052,2026-10-21,Tea,3.0,20 EGP,cash
+5053,2026-10-14,coffee,2.0,45 EGP,cash
+5054,2026-10-16,cake,1.0,60 EGP,cash
+5055,2026-10-03,Tea,1.0,20,cash
+5056,2026-10-04,cake,2.0,60 EGP,wallet
+5057,2026-10-26,cake,3.0,60,card
+5058,2026-10-02,Cake,1.0,60,cash
+5059,2026-10-04,tea,2.0,20 EGP,card
+5060,2026-10-29,coffee,2.0,45,card
+5061,2026-10-10,COFFEE ,1.0,45 EGP,card
+5062,2026-10-08,Juice,2.0,35,wallet
+5063,2026-10-25,COFFEE ,3.0,45 EGP,card
+5064,2026-10-04,Tea,1.0,20 EGP,card
+5065,2026-10-21,coffee,3.0,45,wallet
+5066,2026-10-25,coffee,2.0,45 EGP,cash
+5067,2026-10-28,coffee,4.0,45 EGP,card
+5068,2026-10-11,cake,,60 EGP,card
+5069,2026-10-27,coffee,1.0,45 EGP,cash
+5070,2026-10-08,Tea,1.0,20 EGP,cash
+5071,2026-10-21,coffee,,45 EGP,wallet
+5072,2026-10-12,cake,2.0,60 EGP,card
+5073,2026-10-17, Coffee,3.0,45,cash
+5074,2026-10-13,coffee,3.0,45,cash
+5075,2026-10-23,cake,3.0,60 EGP,card
+5076,2026-10-27,Tea,3.0,20 EGP,card
+5077,2026-10-26,coffee,2.0,45,cash
+5078,2026-10-09,Cake,2.0,60,cash
+5079,2026-10-09,tea,4.0,20 EGP,cash
+5080,2026-10-06,juice,2.0,35 EGP,card
+5081,2026-10-10,Tea,1.0,20 EGP,cash
+5082,2026-10-02,Cake,1.0,60 EGP,wallet
+5083,2026-10-30,coffee,3.0,45,cash
+5084,2026-10-12,Tea,1.0,20 EGP,card
+5085,2026-10-01,JUICE,4.0,35,cash
+5086,2026-10-02,tea,1.0,20 EGP,wallet
+5087,2026-10-27,Juice,12.0,35 EGP,card
+5088,2026-10-14,Tea,2.0,20 EGP,card
+5089,2026-10-13,juice,2.0,35 EGP,cash
+5090,2026-10-22,juice,4.0,35,card
+5091,2026-10-08,COFFEE ,1.0,45,cash
+5092,2026-10-25,juice,1.0,35 EGP,wallet
+5093,2026-10-26,tea,3.0,20 EGP,wallet
+5094,2026-10-06,coffee,1.0,45 EGP,cash
+5095,2026-10-16,Tea,3.0,20,wallet
+5096,2026-10-31, Coffee,4.0,45 EGP,cash
+5097,2026-10-03,Cake,2.0,60 EGP,card
+5098,2026-10-22,coffee,4.0,45,cash
+5099,2026-10-26,coffee,-2.0,45 EGP,cash
+5100,2026-10-04,cake,3.0,60 EGP,wallet
+5101,2026-10-16,juice,2.0,35 EGP,cash
+5102,2026-10-05,Cake,2.0,60,cash
+5103,,Tea,1.0,20 EGP,wallet
+5104,2026-10-16,Tea,1.0,20,cash
+5105,2026-10-11,Tea,3.0,20 EGP,cash
+5106,2026-10-12,cake,1.0,60,wallet
+5107,2026-10-12,coffee,1.0,45,cash
+5108,2026-10-26, Coffee,1.0,45 EGP,cash
+5109,2026-10-26,Tea,4.0,20 EGP,cash
+5110,2026-10-12,JUICE,2.0,35,wallet
+5111,2026-10-28,coffee,3.0,45,wallet
+5112,2026-10-17,juice,2.0,35 EGP,card
+5113,2026-10-28,cake,1.0,60,cash
+5114,2026-10-23,coffee,2.0,45 EGP,card
+5115,2026-10-30,coffee,1.0,45 EGP,cash
+5116,2026-10-20,Tea,1.0,20 EGP,cash
+5117,2026-10-24,cake,1.0,60 EGP,cash
+5118,2026-10-05,coffee,4.0,45 EGP,cash
+5119,2026-10-23,cake,2.0,60,cash
+5120,2026-10-15,juice,2.0,35,card
+5121,2026-10-31,juice,1.0,35 EGP,cash
+5122,2026-10-12,coffee,3.0,45 EGP,cash
+5123,2026-10-26,coffee,2.0,45,wallet
+5124,2026-10-07,Tea,1.0,20 EGP,cash
+5125,2026-10-14, Coffee,1.0,45 EGP,cash
+5126,2026-10-01,Cake,2.0,60,wallet
+5127,2026-10-19,COFFEE ,1.0,45,card
+5128,2026-10-11,Cake,4.0,60,cash
+5129,2026-10-08,coffee,4.0,45 EGP,wallet
+5130,2026-10-30,coffee,2.0,45 EGP,cash
+5131,2026-10-15,juice,,35 EGP,card
+5132,2026-10-09,juice,2.0,35,card
+5133,2026-10-19,cake,2.0,60,cash
+5134,2026-10-09,Cake,2.0,60 EGP,card
+5135,2026-10-15,coffee,1.0,45 EGP,cash
+5136,2026-10-14,Juice,2.0,35 EGP,card
+5137,2026-10-10,Sandwich,4.0,70,card
+5138,2026-10-28,juice,1.0,35 EGP,card
+5139,2026-10-09,coffee,1.0,45,cash
+5140,2026-10-13,coffee,2.0,45 EGP,cash
+5140,2026-10-13,coffee,2.0,45 EGP,cash
+5141,2026-10-15,cake,1.0,60,cash
+5142,2026-10-02,Sandwich,1.0,70,cash
+5143,2026-10-18,coffee,1.0,45 EGP,card
+5144,2026-10-04,cake,1.0,60 EGP,cash
+5145,2026-10-23,juice,,35 EGP,card
+5146,2026-10-07,Juice,2.0,35 EGP,wallet
+5147,2026-10-25,Tea,2.0,20 EGP,card
+5148,2026-10-08,coffee,4.0,45 EGP,card
+5149,2026-10-25, Coffee,1.0,45,cash
+5150,2026-10-25,coffee,4.0,45,card
+5151,2026-10-07,Tea,1.0,20 EGP,cash
+5152,2026-10-07,Tea,1.0,20 EGP,card
+5153,2026-10-25,cake,2.0,60 EGP,card
+5154,2026-10-13,cake,2.0,60,cash
+5154,2026-10-13,cake,2.0,60,cash
+5155,2026-10-17,coffee,2.0,45 EGP,cash
+5156,2026-10-06,cake,2.0,60 EGP,card
+5157,2026-10-24,coffee,4.0,45 EGP,cash
+5158,2026-10-25,Cake,3.0,60,wallet
+5159,2026-10-26,tea,1.0,20 EGP,cash
+5160,2026-10-22,coffee,1.0,45 EGP,card
+5161,2026-10-09,JUICE,4.0,35 EGP,cash
+5162,2026-10-16,Cake,4.0,60 EGP,cash
+5163,2026-10-21,Cake,1.0,60 EGP,cash
+5164,2026-10-20,coffee,4.0,45,cash
+5165,2026-10-24,coffee,3.0,45,card
+5166,2026-10-26,sandwich,2.0,70,card
+5167,2026-10-03,coffee,1.0,45 EGP,cash
+5168,2026-10-27,JUICE,2.0,35 EGP,wallet
+5169,2026-10-07,Tea,1.0,20 EGP,cash
+5170,2026-10-20,cake,3.0,60 EGP,card
+5171,2026-10-04,juice,4.0,35 EGP,cash
+5172,2026-10-30,cake,2.0,60 EGP,card
+5173,2026-10-17,juice,2.0,35 EGP,card
+5174,2026-10-07,JUICE,,35 EGP,card
+5175,2026-10-10,coffee,1.0,45 EGP,card
+5176,2026-10-05, Coffee,4.0,45 EGP,card
+5177,2026-10-18,cake,2.0,60 EGP,cash
+5178,2026-10-30,Tea,1.0,20 EGP,card
+5179,2026-10-31,coffee,2.0,45,wallet
+5180,2026-10-26,cake,2.0,60 EGP,cash
+5181,2026-10-18,Tea,1.0,20,cash
+5182,2026-10-22,coffee,1.0,45 EGP,card
+5183,2026-10-23,Tea,1.0,20,cash
+5184,2026-10-15,coffee,3.0,45,card
+5185,2026-10-24,cake,1.0,60 EGP,wallet
+5186,2026-10-25,JUICE,2.0,35,wallet
+5187,2026-10-27,cake,4.0,60,cash
+5188,2026-10-23,cake,3.0,60 EGP,cash
+5189,2026-10-24,Tea,1.0,20 EGP,cash
+5190,2026-10-20,Tea,3.0,20 EGP,wallet
+5191,2026-10-08, Coffee,20.0,45 EGP,cash
+5192,2026-10-05,Tea,1.0,20 EGP,cash
+5193,2026-10-06,Tea,3.0,20 EGP,card
+5194,2026-10-12,Tea,1.0,20,wallet
+5195,2026-10-03,Tea,4.0,20 EGP,wallet
+5196,2026-10-24,coffee,1.0,45,cash
+5197,2026-10-23,coffee,1.0,45 EGP,cash
+5198,2026-10-22,cake,3.0,60 EGP,wallet
+5199,2026-10-28,coffee,2.0,45 EGP,card
+5200,2026-10-18,coffee,4.0,45 EGP,cash
+5201,2026-10-13,coffee,,45 EGP,wallet
+5202,2026-10-08, Coffee,2.0,45,cash
+5203,2026-10-16,JUICE,1.0,35 EGP,cash
+5204,2026-10-20,COFFEE ,,45 EGP,cash
+5205,2026-10-22,juice,2.0,35 EGP,cash
+5206,2026-10-03,juice,2.0,35,card
+5207,2026-10-18,COFFEE ,2.0,45 EGP,cash
+5208,2026-10-15,JUICE,2.0,35 EGP,wallet
+5209,2026-10-02,Cake,1.0,60 EGP,card
+5210,2026-10-13,Sandwich,1.0,70,cash
+5211,2026-10-04,COFFEE ,3.0,45 EGP,cash
+5212,2026-10-11,cake,3.0,60 EGP,cash
+5213,2026-10-25,coffee,1.0,45 EGP,wallet
+5214,2026-10-25,coffee,1.0,45 EGP,card
+5215,2026-10-22,juice,4.0,35 EGP,cash
+5216,2026-10-07,sandwich,1.0,70 EGP,cash
+5217,2026-10-16,sandwich,2.0,70,card
+5218,2026-10-19,Cake,2.0,60 EGP,cash
+5219,2026-10-24,Cake,3.0,60 EGP,cash
+5220,2026-10-08,Tea,4.0,20 EGP,cash
+5221,2026-10-02,cake,3.0,60,card
+5222,2026-10-11,Cake,1.0,60 EGP,wallet
+5223,,coffee,3.0,45,cash
+5224,2026-10-24,cake,2.0,60,card
+5225,2026-10-14, Coffee,1.0,45 EGP,cash
+5226,2026-10-28,Tea,3.0,20,wallet
+5227,,coffee,1.0,45 EGP,cash
+5228,2026-10-24,cake,1.0,60 EGP,cash
+5229,2026-10-02,Sandwich,1.0,70 EGP,cash
+5230,2026-10-29,coffee,2.0,45 EGP,wallet
+5231,2026-10-08,Juice,4.0,35 EGP,cash
+5232,2026-10-06,coffee,1.0,45,cash
+5233,2026-10-29,Tea,1.0,20,cash
+5234,2026-10-02,cake,1.0,60 EGP,cash
+5235,2026-10-05, Coffee,4.0,45,card
+5236,,juice,1.0,35 EGP,card
+5237,2026-10-24,Juice,2.0,35,cash
+5238,2026-10-12,Sandwich,2.0,70 EGP,cash
+5239,2026-10-27,Cake,1.0,60,wallet
+5240,2026-10-08,coffee,3.0,45 EGP,cash
+5241,2026-10-02,sandwich,4.0,70 EGP,wallet
+5242,2026-10-13,Tea,3.0,20 EGP,wallet
+5243,2026-10-06,coffee,4.0,45 EGP,wallet
+5244,2026-10-14,tea,1.0,20,wallet
+5245,2026-10-06,juice,2.0,35,cash
+5246,2026-10-22,Sandwich,2.0,70 EGP,cash
+5247,2026-10-10,coffee,3.0,45 EGP,wallet
+5248,2026-10-09,COFFEE ,1.0,45,wallet
+5249,2026-10-17,cake,1.0,60 EGP,cash
+5250,2026-10-05,coffee,3.0,45 EGP,cash
+5251,2026-10-15,coffee,4.0,45 EGP,cash
+5252,2026-10-22,coffee,1.0,45 EGP,card
+5253,2026-10-29,COFFEE ,2.0,45,wallet
+5254,2026-10-25,sandwich,1.0,70,card
+5255,2026-10-26,sandwich,4.0,70,cash
+5256,2026-10-05,Cake,1.0,60,cash
+5257,2026-10-02,Cake,2.0,60 EGP,cash
+5258,2026-10-07,Tea,2.0,20 EGP,wallet
+5259,2026-10-24,coffee,3.0,45 EGP,cash
+5260,2026-10-13,sandwich,1.0,70 EGP,wallet
+5261,2026-10-27,JUICE,2.0,35,cash
+5262,2026-10-14,COFFEE ,2.0,45 EGP,cash
+5263,2026-10-13,coffee,1.0,45 EGP,card
+5264,2026-10-30,coffee,3.0,45,card
+5265,2026-10-21,Cake,1.0,60 EGP,cash
+5266,2026-10-25,Cake,3.0,60,cash
+5267,2026-10-31,coffee,1.0,45 EGP,cash
+5268,2026-10-01,Tea,3.0,20 EGP,cash
+5269,2026-10-13,Tea,2.0,20,card
+5270,2026-10-10,Juice,2.0,35,card
+5271,2026-10-20,tea,1.0,20,card
+5271,2026-10-20,tea,1.0,20,card
+5272,2026-10-24,juice,4.0,35,wallet
+5273,2026-10-21,Tea,3.0,20 EGP,cash
+5274,2026-10-03,Tea,1.0,20,cash
+5275,2026-10-16,Cake,1.0,60,wallet
+5276,2026-10-17,coffee,2.0,45 EGP,cash
+5277,2026-10-29,Juice,4.0,35 EGP,cash
+5278,2026-10-31, Coffee,1.0,45,cash
+5279,2026-10-04,tea,1.0,20,cash
+5280,2026-10-16,Sandwich,2.0,70,card
+5281,2026-10-05,coffee,2.0,45,cash
+5282,2026-10-10,cake,2.0,60 EGP,cash
+5283,2026-10-10,coffee,1.0,45,card
+5284,2026-10-30,Juice,1.0,35,cash
+5285,2026-10-17, Coffee,1.0,45 EGP,cash
+5286,2026-10-18,coffee,1.0,45,cash
+5287,2026-10-19,tea,-1.0,20 EGP,cash
+5288,2026-10-26,Tea,3.0,20,cash
+5289,2026-10-22,Cake,4.0,60 EGP,wallet
+5290,2026-10-10,coffee,1.0,45 EGP,card
+5291,2026-10-19,tea,1.0,20,card
+5292,2026-10-10,Cake,2.0,60 EGP,card
+5293,2026-10-09,Tea,1.0,20,cash
+5294,2026-10-09,Cake,1.0,60,cash
+5295,2026-10-26,JUICE,4.0,35,cash
+5296,2026-10-19,tea,1.0,20,cash
+5297,2026-10-18,juice,2.0,35,card
+5298,2026-10-22,cake,3.0,60 EGP,card
+5299,2026-10-04,tea,3.0,20 EGP,wallet
+5300,2026-10-17,Cake,1.0,60 EGP,card
+5301,2026-10-26,juice,2.0,35 EGP,wallet
+5302,2026-10-08,coffee,2.0,45 EGP,wallet
+5303,2026-10-20,Juice,2.0,35 EGP,wallet
+5304,2026-10-16,cake,3.0,60,cash
+5305,2026-10-06,coffee,3.0,45 EGP,card
+5306,2026-10-07,sandwich,15.0,70 EGP,card
+5307,2026-10-24,coffee,1.0,45 EGP,wallet
+5308,2026-10-26,cake,2.0,60 EGP,cash
+5309,2026-10-02,Juice,2.0,35 EGP,cash
+5310,2026-10-17,cake,2.0,60,cash
+5311,2026-10-19,coffee,1.0,45 EGP,card
+5312,2026-10-27,Tea,3.0,20 EGP,cash
+5313,2026-10-03,coffee,1.0,45 EGP,wallet
+5314,2026-10-11,juice,4.0,35,cash
+5315,2026-10-18,coffee,1.0,45,wallet
+5316,2026-10-02,coffee,3.0,45,card
+5317,2026-10-31,Juice,2.0,35 EGP,cash
+5318,2026-10-07,juice,2.0,35 EGP,cash
+5319,2026-10-11,cake,1.0,60 EGP,card
+5320,2026-10-17,Tea,1.0,20 EGP,card
+5321,2026-10-14,coffee,3.0,45,cash
+5322,2026-10-17,coffee,3.0,45 EGP,cash
+5323,2026-10-07,coffee,1.0,45 EGP,card
+5324,2026-10-27,cake,1.0,60 EGP,wallet
+5325,2026-10-27,Sandwich,1.0,70 EGP,card
+5326,2026-10-15,cake,2.0,60 EGP,cash
+5327,2026-10-05,Tea,1.0,20 EGP,wallet
+5328,2026-10-27,cake,1.0,60 EGP,cash
+5329,2026-10-19,tea,3.0,20 EGP,wallet
+5330,2026-10-20,Cake,3.0,60,cash
+5331,2026-10-05,sandwich,4.0,70,card
+5332,2026-10-18,coffee,12.0,45,cash
+5333,2026-10-12,COFFEE ,1.0,45,wallet
+5334,2026-10-19,Sandwich,1.0,70 EGP,cash
+5334,2026-10-19,Sandwich,1.0,70 EGP,cash
+5335,2026-10-29,cake,2.0,60 EGP,wallet
+5336,2026-10-27,juice,2.0,35 EGP,cash
+5337,2026-10-06,coffee,1.0,45 EGP,wallet
+5338,2026-10-31,coffee,1.0,45,wallet
+5339,2026-10-15,cake,3.0,60 EGP,cash
+5340,2026-10-12,juice,2.0,35,cash
+5341,2026-10-12,COFFEE ,1.0,45,card
+5342,2026-10-20,Cake,2.0,60 EGP,cash
+5343,2026-10-30,tea,2.0,20 EGP,card
+5344,2026-10-12,Tea,3.0,20 EGP,cash
+5345,2026-10-11,coffee,1.0,45 EGP,cash
+5346,2026-10-17,coffee,1.0,45,wallet
+5347,2026-10-12,cake,1.0,60 EGP,wallet
+5348,2026-10-30,cake,3.0,60,card
+5349,2026-10-31,sandwich,1.0,70 EGP,cash
+5350,2026-10-28,juice,2.0,35 EGP,wallet
+5351,2026-10-06,juice,25.0,35 EGP,cash
+5352,2026-10-06,Tea,1.0,20 EGP,cash
+5353,2026-10-07,sandwich,1.0,70 EGP,cash
+5354,2026-10-06, Coffee,3.0,45 EGP,card
+5355,2026-10-15,cake,,60 EGP,wallet
+5356,2026-10-29,juice,2.0,35 EGP,cash
+5357,2026-10-27,Tea,3.0,20 EGP,wallet
+5358,2026-10-30,juice,4.0,35 EGP,cash
+5359,2026-10-14,juice,2.0,35,wallet
+5360,2026-10-09,tea,3.0,20 EGP,cash
+5361,2026-10-24,juice,2.0,35,cash
+5362,2026-10-31,cake,1.0,60 EGP,wallet
+5363,2026-10-19,Tea,3.0,20 EGP,cash
+5364,2026-10-08,coffee,1.0,45 EGP,cash
+5365,2026-10-03,juice,1.0,35,cash
+5366,2026-10-12,Cake,1.0,60,cash
+5367,2026-10-23,juice,4.0,35 EGP,card
+5368,2026-10-22,juice,2.0,35,cash
+5369,,coffee,4.0,45 EGP,card
+5370,2026-10-09,cake,2.0,60 EGP,cash
+5371,2026-10-30,coffee,1.0,45,cash
+5372,2026-10-09,coffee,1.0,45 EGP,cash
+5373,2026-10-05,tea,3.0,20 EGP,cash
+5374,2026-10-23,coffee,2.0,45 EGP,cash
+5375,2026-10-29,tea,4.0,20 EGP,cash
+5376,2026-10-30,Cake,4.0,60,card
+5377,2026-10-10,COFFEE ,1.0,45 EGP,wallet
+5378,2026-10-16,juice,2.0,35 EGP,cash
+5379,2026-10-21,cake,1.0,60 EGP,cash
+5380,2026-10-30,cake,1.0,60 EGP,wallet
+5381,2026-10-30,Tea,1.0,20 EGP,card
+5382,2026-10-14,coffee,4.0,45 EGP,cash
+5383,2026-10-19,Sandwich,4.0,70 EGP,cash
+5384,2026-10-13,sandwich,4.0,70 EGP,wallet
+5385,2026-10-15,Sandwich,1.0,70 EGP,card
+5386,2026-10-08,COFFEE ,2.0,45 EGP,card
+5387,2026-10-29,juice,1.0,35 EGP,cash
+5388,2026-10-20,Sandwich,1.0,70 EGP,cash
+5389,2026-10-16,juice,2.0,35 EGP,wallet
+5390,2026-10-15,Tea,1.0,20 EGP,cash
+5391,2026-10-04,COFFEE ,3.0,45 EGP,cash
+5392,2026-10-30,juice,2.0,35 EGP,wallet
+5393,2026-10-30,coffee,2.0,45 EGP,card
+5394,2026-10-15,coffee,1.0,45,cash
+5395,2026-10-11,cake,1.0,60 EGP,cash
+5395,2026-10-11,cake,1.0,60 EGP,cash
+5396,2026-10-05,coffee,1.0,45 EGP,cash
+5397,2026-10-26,coffee,3.0,45,cash
+5398,2026-10-16,tea,1.0,20 EGP,wallet
+5399,2026-10-31,Cake,3.0,60,card
+5400,2026-10-28,COFFEE ,1.0,45 EGP,cash
+5401,2026-10-12,Juice,1.0,35,cash
+5402,2026-10-13,juice,2.0,35,cash
+5403,2026-10-25,Cake,2.0,60,cash
+5404,2026-10-26,Tea,1.0,20,cash
+5405,2026-10-14,coffee,1.0,45,wallet
+5406,2026-10-05,coffee,4.0,45,card
+5407,2026-10-09,coffee,1.0,45,cash
+5408,2026-10-27,cake,3.0,60 EGP,cash
+5409,2026-10-24,COFFEE ,1.0,45,cash
+5410,2026-10-24,juice,999.0,35 EGP,cash
+5411,2026-10-02,Sandwich,1.0,70 EGP,card
+5412,2026-10-24,coffee,1.0,45 EGP,card
+5413,2026-10-10,Tea,2.0,20,card
+5414,2026-10-23,Tea,2.0,20,card
+5415,2026-10-10,cake,3.0,60,cash
+5416,2026-10-29,Juice,2.0,35 EGP,wallet
+5417,2026-10-05,cake,2.0,60,card
+5418,2026-10-22,coffee,4.0,45,cash
+5419,2026-10-15,cake,1.0,60 EGP,wallet
+5420,2026-10-24,cake,1.0,60 EGP,card
+5421,2026-10-13,Cake,3.0,60,cash
+5422,2026-10-18,COFFEE ,1.0,45,wallet
+5423,2026-10-23,tea,1.0,20 EGP,cash
+5424,2026-10-12,cake,1.0,60,cash
+5425,2026-10-24,cake,1.0,60 EGP,wallet
+5426,2026-10-08,coffee,1.0,45,wallet
+5427,2026-10-14,Tea,1.0,20,cash
+5428,2026-10-10,JUICE,2.0,35 EGP,card
+5429,2026-10-15,coffee,3.0,45,cash
+5430,2026-10-03, Coffee,1.0,45,cash
+5431,2026-10-26,coffee,3.0,45,card
+5432,2026-10-12,sandwich,4.0,70 EGP,wallet
+5433,2026-10-24,cake,1.0,60 EGP,cash
+5434,2026-10-16,cake,3.0,60,card
+5435,2026-10-20,juice,2.0,35 EGP,wallet
+5436,2026-10-09,Tea,3.0,20,cash
+5437,2026-10-25,cake,1.0,60,cash
+5438,2026-10-06,Juice,,35 EGP,card
+5439,2026-10-06,JUICE,1.0,35 EGP,card
+5440,2026-10-08,Tea,1.0,20,cash
+5441,2026-10-16,juice,1.0,35,wallet
+5442,2026-10-09,Cake,2.0,60,card
+5443,2026-10-11,juice,2.0,35 EGP,wallet
+5444,2026-10-03,Tea,4.0,20 EGP,card
+5445,2026-10-10,sandwich,1.0,70 EGP,card
+5446,2026-10-15,sandwich,1.0,70,cash
+5447,2026-10-22,tea,3.0,20,cash
+5448,2026-10-28,juice,2.0,35,card
+5449,2026-10-03,sandwich,1.0,70 EGP,card
+5450,2026-10-11,Juice,2.0,35 EGP,card
+5451,2026-10-31,coffee,1.0,45,card
+5452,2026-10-03,juice,2.0,35 EGP,card
+5453,2026-10-14,juice,4.0,35,wallet
+5454,2026-10-07,coffee,1.0,45 EGP,wallet
+5455,2026-10-03,coffee,1.0,45 EGP,cash
+5456,2026-10-24,juice,2.0,35,cash
+5457,2026-10-06,coffee,4.0,45,cash
+5458,2026-10-30, Coffee,4.0,45,cash
+5459,2026-10-08,coffee,1.0,45,cash
+5460,2026-10-15,COFFEE ,1.0,45 EGP,card
+5461,2026-10-21,Sandwich,2.0,70,cash
+5462,2026-10-06,coffee,3.0,45 EGP,cash
+5463,2026-10-08,juice,2.0,35 EGP,wallet
+5464,2026-10-14,Tea,1.0,20 EGP,cash
+5465,2026-10-21,tea,1.0,20 EGP,wallet
+5466,2026-10-16,cake,2.0,60 EGP,cash
+5467,2026-10-01,coffee,1.0,45 EGP,cash
+5468,2026-10-24,Tea,1.0,20,cash
+5469,2026-10-08,JUICE,4.0,35 EGP,wallet
+5470,2026-10-30,cake,1.0,60 EGP,cash
+5471,2026-10-14,Sandwich,4.0,70,card
+5472,2026-10-02,coffee,3.0,45,cash
+5473,2026-10-06,coffee,1.0,45,card
+5474,2026-10-18,coffee,1.0,45 EGP,card
+5475,2026-10-09,coffee,1.0,45 EGP,wallet
+5476,2026-10-23,COFFEE ,1.0,45 EGP,cash
+5477,2026-10-20,coffee,4.0,45 EGP,cash
+5478,2026-10-22,sandwich,1.0,70 EGP,cash
+5478,2026-10-22,sandwich,1.0,70 EGP,cash
+5479,2026-10-21,coffee,1.0,45,cash
+5480,2026-10-06,Cake,1.0,60 EGP,cash
