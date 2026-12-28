@@ -1,6 +1,6 @@
 # GDG on Campus CIC · Data Science & AI Track
 
-Hi, I'm **Ahmed Tawfeek**, a third-year Computer Science student at the Canadian International College.
+Hi, I'm **Ahmed Tawfeek**, a third-year Information Systems student at Damanhour University.
 This repository holds my work from the GDG on Campus CIC Data Science & AI track (2026–27):
 from Python basics to data analysis, machine learning, deep learning and LLM apps.
 
@@ -17,9 +17,12 @@ from Python basics to data analysis, machine learning, deep learning and LLM app
 
 | # | Work | Topic | Status |
 |---|---|---|---|
-| A01 | First Steps in Python | variables, types, input/output | ✅ |
-| A02 | Control Flow and Lists | if, loops, lists | ✅ |
-| A03 | Functions, Dictionaries, Strings | functions, dicts, text cleaning | ✅ |
-| A04 | Weather Analyst | NumPy and pandas | ⏳ |
+| A01 | My First Notebook | variables, types, input/output | ✅ |
+| A02 | Sensor Readings Report | if / elif / else, loops, lists | ✅ |
+| A03 | Order Processor | functions, dictionaries, strings | ✅ |
+| A04 | Weather Analyst | NumPy and pandas | ✅ turned in |
+| A05 | Clean & Describe the Store | data cleaning, merging, describing | ✅ |
+| A06 | Tell a Data Story | Matplotlib, Seaborn, EDA | ✅ |
+| GitHub Task | Track repository | Git and GitHub from the terminal | ✅ |
 
-*Tools: Python, NumPy, pandas, Google Colab, Git & GitHub.*
+*Tools: Python, NumPy, pandas, Matplotlib, Seaborn, Google Colab, Git & GitHub.*
